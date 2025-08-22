@@ -1,0 +1,12 @@
+{
+  "stories": [
+    {
+      "text": "Our company was founded in a small garage by two friends with a passion for innovation.",
+      "category": "origin_story"
+    },
+    {
+      "text": "We believe in the power of technology to connect people and create meaningful experiences.",
+      "category": "mission_statement"
+    }
+  ]
+}
